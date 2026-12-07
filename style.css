@@ -1,0 +1,52 @@
+@font-face {
+    font-family: 'MainFont';
+    src: url('Stroke-082d.ttf') format('truetype');
+}
+
+
+body{
+    background: url("bg.avif") center / cover no-repeat fixed;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'MainFont';
+    font-size: 60px;
+}
+
+p {
+    font-size: 18px;
+    color: white;
+    background: black;
+    border: 2px solid #8b7653;
+    padding: 10px 10px;
+    width: 85%;
+    margin: 20px auto;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+button {
+    font-size: 20px;
+    font-family: 'MainFont';
+    background: black;
+    padding: 10px 10px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.left {
+    position: absolute;
+    width: 250px;
+    height: auto;
+    left: 3.5%;
+    z-index: 2;
+    bottom: 470px;
+}
+
+.instruction {
+    margin-top:210px;
+    z-index: 1;
+}
