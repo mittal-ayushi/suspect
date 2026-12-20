@@ -36,7 +36,7 @@ function chooseCulprit(n){
     if (n === 3) {
         Popup(
             "CORRECT!",
-            "You caught the culprit! The Math Teacher did it!"
+            "You caught the culprit! The Math Teacher did it! It is not possible to check exam papers on the first day of school."
         );
     }
     else {
