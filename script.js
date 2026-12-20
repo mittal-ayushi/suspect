@@ -31,12 +31,18 @@ function accuse(){
 function closeaccuse(){
     document.getElementById("accusepopup").style.display = "none";
 }
-function chooseculprit(n){
+function chooseCulprit(n){
     closeaccuse();
-    if (n==3){
-        Popup("correct")
+    if (n === 3) {
+        Popup(
+            "CORRECT!",
+            "You caught the culprit! The Math Teacher did it!"
+        );
     }
     else {
-        Popup("wrong")
+        Popup(
+            "WRONG!",
+            "That's not the culprit. Investigate the suspects again!"
+        )
     }
 }
