@@ -12,15 +12,33 @@
     <img id="detective" src="detective.png" class="left" height="200">
     <p class="instruction"> Click on each of the suspects to listen to their hearing. Then Click on Accuse to make a decision </p>
 </div>
-<button onclick=windows.href> SUSPECT 1 </button>
+<button onclick="showSuspect(1)"> SUSPECT 1 </button>
+<button  onclick="showSuspect(2)"> SUSPECT 2 </button>
+<button  onclick="showSuspect(3)"> SUSPECT 3 </button>
+<button  onclick="showSuspect(4)"> SUSPECT 4 </button>
 <br>
-<button onclick=windows.href> SUSPECT 2 </button>
-<br>
-<button onclick=windows.href> SUSPECT 3 </button>
-<br>
-<button onclick=windows.href> SUSPECT 4 </button>
-<br>
-<button onclick=windows.href> ACCUSE </button>
-</body>
+<button  onclick="accuse()"> ACCUSE </button>
 
+<div id="popup" class="popup">
+    <div class="popup-box">
+        <h2 id="Title"></h2>
+        <p id="Contents"></p>
+        <button onclick="closebox()">CLOSE</button>
+    </div>
+</div>
+<div id="accusepopup" class="popup">
+    <div class="popup-box">
+        <h2 id="Title"> Who is the culprit??? </h2>
+        <button onclick="chooseCulprit(1)">The Gardener</button>
+        <button onclick="chooseCulprit(2)">The Soccer Coach</button>
+        <button onclick="chooseCulprit(3)">The Math Teacher</button>
+        <button onclick="chooseCulprit(4)">The Principal</button>
+
+        <p id="Contents"></p>
+        <button onclick="closebox()">CLOSE</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
 </html>
