@@ -2,7 +2,7 @@
 
 A small detective game where you investigate 4 suspects to decide the culprit.
 
-Demo Link - 
+Demo Link - suspectgame.netlify.app
 
 ## To Run Locally
 
